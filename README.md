@@ -115,21 +115,7 @@ trackingID,receiverName,receiverCity,receiverAddress,senderName,senderCity,statu
 
 Example:
 ```
-1001,Danish,Lahore,house,Ali,Karachi,Arrived AT warehouse,1,300,1000,1300
-```
-
-## Project Structure
-
-```
-DSA LAB PROJECT/
-├── Source code/
-│   ├── ProjectDsaLab.cpp    # Main source code
-│   ├── ProjectDsaLab.exe    # Compiled executable
-│   └── parcel_data.txt      # Data storage file
-├── Documentation.docx        # Project documentation
-├── Report.docx              # Project report
-├── User Manual.docx         # User manual
-└── README.md                # This file
+1001,ahmed,Lahore,house,Ali,Karachi,Arrived AT warehouse,1,300,1000,1300
 ```
 
 ## Key Functions
@@ -168,3 +154,4 @@ This project is developed as part of a DSA Lab assignment.
 ## Author
 
 Developed for Data Structures and Algorithms Lab Project.
+
